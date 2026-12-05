@@ -28,9 +28,10 @@ counts=Counter(r['stage'] for r in records)
 n=len(records)
 assert n and set(counts)==set(stages)
 body = """<section class="institute-hero"><div class="shell">
-<p class="kicker">Health AI Evaluation and Causality Institute</p>
-<h1>Health AI Evaluation</h1>
-<p class="lead">HAEC is a proposed nonprofit institute dedicated to the science of evaluating AI in health. We examine how researchers test AI systems, what they use as a reference, and how independent experts judge whether AI-assisted decisions are reliable.</p>
+<p class="kicker">About HAEC Institute</p>
+<h1>Advancing trustworthy AI in health through evaluation and causal reasoning</h1>
+<p class="lead">HAEC Institute is an independent nonprofit research initiative dedicated to advancing the evaluation, reliability, and validity of artificial intelligence in healthcare and biomedical research.</p>
+<p class="lead">We bring together researchers, healthcare professionals, and industry practitioners to develop rigorous evaluation methods, establish trustworthy evidence, and promote responsible AI through independent research, education, and collaboration.</p>
 <div class="actions"><a class="button" href="#institute">Explore our research</a><a class="textlink" href="site/founding-brief.pdf">Founding brief (PDF)</a></div>
 </div></section>
 <section class="pathways"><div class="shell pathways-grid">
