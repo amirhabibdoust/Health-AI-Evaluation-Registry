@@ -29,8 +29,8 @@ n=len(records)
 assert n and set(counts)==set(stages)
 body = """<section class="institute-hero"><div class="shell">
 <p class="kicker">Health AI Evaluation and Causality Institute</p>
-<h1>How well does AI reason<br> about health?</h1>
-<p class="lead">HAEC is a proposed nonprofit research institute. We study how AI explains health events, draws conclusions from data, and reasons about the effects of interventions.</p>
+<h1>Health AI Evaluation</h1>
+<p class="lead">HAEC is a proposed nonprofit institute dedicated to the science of evaluating AI in health. We examine how researchers test AI systems, what they use as a reference, and how independent experts judge whether AI-assisted decisions are reliable.</p>
 <div class="actions"><a class="button" href="#institute">Explore our research</a><a class="textlink" href="site/founding-brief.pdf">Founding brief (PDF)</a></div>
 </div></section>
 <section class="pathways"><div class="shell pathways-grid">
@@ -38,7 +38,7 @@ body = """<section class="institute-hero"><div class="shell">
 <a href="#review"><strong>Independent review</strong><span>How domain experts would assess AI claims and the evidence behind them.</span></a>
 <a href="#collaborate"><strong>Work with HAEC</strong><span>Bring a case, propose an evaluation, or contribute a paper.</span></a>
 </div></section>
-<section class="shell section" id="institute"><p class="kicker">Research agenda</p><h2>One heat wave, three questions</h2><p class="intro">Hospital admissions rise after a heat wave. How should we evaluate the conclusions an AI draws?</p><div class="three">
+<section class="shell section" id="institute"><p class="kicker">Research agenda</p><h2>Evaluating AI reasoning in health</h2><p class="intro">Consider a rise in hospital admissions after a heat wave. Each type of claim an AI makes calls for a different evaluation.</p><div class="three">
 <article><h3>Abductive reasoning</h3><p>What could explain the increase? An expert can check whether the AI considered competing explanations and identified evidence that would distinguish them.</p></article>
 <article><h3>Inductive reasoning</h3><p>Would the pattern hold in another city or summer? Researchers can test how well the AI’s prediction travels across populations.</p></article>
 <article><h3>Causal reasoning</h3><p>Would opening cooling centers reduce admissions? Researchers can examine the proposed comparison and the assumptions behind the AI’s answer.</p></article></div>
