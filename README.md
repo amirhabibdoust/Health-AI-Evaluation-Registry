@@ -1,4 +1,4 @@
-# AI evaluation in health research
+# Health AI Evaluation
 
 This living research repository is dedicated to the evaluation of artificial intelligence in health research, with a focus on epidemiology, biostatistics, and causal reasoning. It asks how researchers judge the methodological decisions an AI makes when designing, analyzing, or interpreting an observational study, and what happens when they act on those decisions.
 
