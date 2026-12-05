@@ -1,0 +1,141 @@
+[
+  {
+    "name": "AI Evaluation",
+    "subtitle": "Establishing rigorous foundations for evaluating artificial intelligence",
+    "intro": [
+      "As AI systems become increasingly capable of performing complex intellectual and professional tasks, conventional performance metrics alone may fail to capture important dimensions of their behavior.",
+      "Our AI Evaluation program aims to develop rigorous methodologies for assessing AI capabilities, reliability, reasoning, scientific validity, and performance across diverse tasks and environments.",
+      "Healthcare and biomedical research are initial priority domains, where AI-generated conclusions can have significant scientific and clinical consequences."
+    ],
+    "areas": [
+      [
+        "Evaluation Methodologies and Benchmarks",
+        "Developing evaluation frameworks, performance metrics, scoring rubrics, benchmarks, and validation protocols for AI systems and agents."
+      ],
+      [
+        "Reliability, Uncertainty, and Reproducibility",
+        "Investigating run-to-run variability, uncertainty quantification, consistency, robustness, and reproducibility of AI-generated outputs."
+      ],
+      [
+        "Agentic AI Evaluation",
+        "Developing methodologies for evaluating autonomous and multi-agent systems, including complex workflows, tool use, verification, decision-making, and error propagation."
+      ],
+      [
+        "Causality and Causal Reasoning",
+        "Investigating the ability of AI systems to distinguish association from causation, reason about interventions and counterfactuals, and generate scientifically justified causal conclusions."
+      ],
+      [
+        "AI-Assisted Scientific Research",
+        "Evaluating AI systems performing scientific tasks, including hypothesis generation, study design, statistical analysis, causal inference, evidence synthesis, and scientific interpretation."
+      ],
+      [
+        "Healthcare and Biomedical AI Evaluation",
+        "Developing domain-specific evaluation methodologies for clinical AI, biomedical foundation models, epidemiological research, biostatistics, and AI-assisted health decision-making."
+      ]
+    ]
+  },
+  {
+    "name": "AI Safety",
+    "subtitle": "Developing AI systems that remain safe as their capabilities advance",
+    "intro": [
+      "As artificial intelligence systems become increasingly capable, autonomous, and integrated into consequential decisions, preventing unintended harm becomes a fundamental research challenge.",
+      "Our AI Safety program aims to investigate the mechanisms underlying unsafe AI behavior and develop approaches that improve alignment, oversight, interpretability, and control."
+    ],
+    "areas": [
+      [
+        "AI Alignment",
+        "Investigating how AI systems can be designed to behave consistently with intended human objectives, values, and constraints."
+      ],
+      [
+        "AI Control and Human Oversight",
+        "Developing mechanisms that support effective monitoring, intervention, and control of increasingly autonomous AI systems."
+      ],
+      [
+        "Interpretability",
+        "Investigating how AI systems generate outputs, make decisions, and develop internal representations, with the objective of better understanding their behavior and limitations."
+      ],
+      [
+        "Agent Safety",
+        "Developing methods to prevent unsafe actions, cascading failures, unauthorized operations, and unintended consequences in autonomous and multi-agent systems."
+      ],
+      [
+        "Emerging AI Risks",
+        "Investigating risks associated with increasingly capable AI systems, including unexpected behavior, emerging capabilities, and failures of existing safeguards."
+      ],
+      [
+        "Safety in High-Stakes Applications",
+        "Developing safety approaches for AI systems operating in consequential environments, including healthcare, scientific research, and critical infrastructure."
+      ]
+    ]
+  },
+  {
+    "name": "AI Security",
+    "subtitle": "Protecting artificial intelligence systems against emerging threats",
+    "intro": [
+      "The increasing integration of artificial intelligence into digital infrastructure, scientific research, healthcare, and organizational operations introduces new security challenges.",
+      "AI systems can become targets of malicious manipulation, unauthorized access, information leakage, and exploitation. Increasingly autonomous systems also introduce new attack surfaces through their access to tools, databases, and external environments.",
+      "Our AI Security program aims to understand these emerging threats and develop practical approaches to protecting AI systems, their users, and the environments in which they operate."
+    ],
+    "areas": [
+      [
+        "Adversarial Machine Learning",
+        "Investigating adversarial vulnerabilities and developing methods to improve the robustness of AI systems against malicious manipulation."
+      ],
+      [
+        "Security of Autonomous AI Agents",
+        "Developing secure architectures, access controls, monitoring mechanisms, and safeguards for AI agents interacting with tools, software, and external environments."
+      ],
+      [
+        "Model and Data Security",
+        "Investigating threats to model integrity, sensitive information, training data, and AI supply chains."
+      ],
+      [
+        "AI-Powered Cybersecurity",
+        "Exploring how artificial intelligence can contribute to defensive cybersecurity, threat detection, and protection of digital infrastructure."
+      ],
+      [
+        "Frontier AI Security",
+        "Investigating emerging security challenges associated with increasingly capable AI systems, including unauthorized access, model theft, and malicious use."
+      ],
+      [
+        "Healthcare AI Security",
+        "Addressing security and privacy challenges associated with AI-enabled healthcare infrastructure, medical data, clinical applications, and biomedical research systems."
+      ]
+    ]
+  },
+  {
+    "name": "AI Governance",
+    "subtitle": "Building foundations for responsible AI development and deployment",
+    "intro": [
+      "The rapid advancement of artificial intelligence creates challenges that cannot be addressed through technical innovation alone.",
+      "Effective governance requires institutional frameworks, standards, policies, accountability mechanisms, and evidence-informed decision-making that evolve alongside AI capabilities.",
+      "Our AI Governance program aims to advance research that supports responsible AI development, deployment, and oversight across sectors."
+    ],
+    "areas": [
+      [
+        "AI Standards and Reporting Guidelines",
+        "Developing transparent standards, reporting frameworks, and best practices for AI research, evaluation, and deployment."
+      ],
+      [
+        "AI Risk Management",
+        "Investigating methodologies and institutional frameworks for identifying, characterizing, communicating, and managing AI-related risks."
+      ],
+      [
+        "Independent Assessment and Accountability",
+        "Exploring mechanisms for independent AI assessment, transparency, auditing, and accountability."
+      ],
+      [
+        "Frontier AI Governance",
+        "Investigating governance challenges associated with increasingly capable and autonomous AI systems, including institutional preparedness and oversight."
+      ],
+      [
+        "Responsible AI Policy",
+        "Contributing evidence-informed research to policy discussions concerning AI development, deployment, regulation, and societal impact."
+      ],
+      [
+        "Healthcare AI Governance",
+        "Investigating governance frameworks for clinical AI, medical foundation models, AI-assisted biomedical research, and automated health-related decision-making."
+      ]
+    ]
+  }
+]

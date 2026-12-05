@@ -23,6 +23,6 @@ The manuscript and appendix report the December 4, 2026 snapshot. At that cutoff
 
 Open `index.html` in a browser from a local copy of this repository. The study index works offline. After updating the Markdown study records, run `python site/build.py` to regenerate the site and review the dated screening totals before sharing a new snapshot.
 
-### Planned website sections
+### AESSI institute preview
 
-As the institute develops, the site can expand into About (mission and identity), Research (pillars and projects), Evaluation (methods, benchmarks and assessments), Community (researchers, advisors and collaborators), Events (workshops and seminars), Resources (publications, guidelines and tools), and Get involved (collaboration, partnerships and funding inquiries).
+The proposed AI Evaluation, Safety and Security Institute has four research programs covering evaluation, safety, security, and governance. Health AI Evaluation is the living review linked under Resources. Open the homepage to explore the eight navigation sections, the four program pages, and the revised founding brief. The site remains a private preview.
