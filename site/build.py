@@ -40,7 +40,7 @@ body = """<section class="institute-hero"><div class="shell">
 <a href="#collaborate"><strong>Research community</strong><span>Explore opportunities to collaborate, advise, partner, or support research.</span></a>
 </div></section>
 <section class="shell section" id="institute"><p class="kicker">Research agenda</p><h2>Advancing AI evaluation in health</h2><p class="intro">HAEC aims to develop rigorous approaches to evaluating the validity, reliability, reasoning, and performance of AI systems in healthcare and biomedical research.</p><div class="three">
-<article><h3>AI Evaluation Methods</h3><p>Develop benchmarks, metrics, and scoring methods that measure how well an AI system performs the health task it was designed for.</p></article>
+<article><h3>Health AI Evaluation Methods</h3><p>Develop benchmarks, metrics, and scoring methods that measure how well an AI system performs the health task it was designed for.</p></article>
 <article><h3>Causality and Reasoning</h3><p>Evaluate how AI weighs competing explanations, generalizes from observations, and reasons about interventions. These tasks call for abductive, inductive, and causal reasoning.</p></article>
 <article><h3>Reliability and Uncertainty</h3><p>Test whether findings reproduce across runs and settings, measure variability in outputs, and assess how accurately a system quantifies uncertainty.</p></article>
 <article><h3>Agentic AI Evaluation</h3><p>Assess autonomous decisions within multistep workflows and trace how an error in one step affects later actions and the final result.</p></article>
