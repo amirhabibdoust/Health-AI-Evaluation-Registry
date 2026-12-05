@@ -30,15 +30,18 @@ assert n and set(counts)==set(stages)
 body = """<section class="institute-hero" id="about"><div class="shell">
 <p class="kicker">About HAEC Institute</p>
 <h1>Advancing trustworthy AI in health through evaluation and causal reasoning</h1>
-<p class="lead">HAEC Institute is being established as an independent nonprofit research initiative to advance the evaluation, reliability, and validity of AI in healthcare and biomedical research.</p>
+<p class="lead">HAEC Institute is being established as an independent nonprofit research initiative. Our primary mission is to advance AI evaluation in health. Our goal is trustworthy AI and reliable evidence for healthcare and biomedical research.</p>
 <p class="lead">We aim to bring researchers, healthcare professionals, and industry practitioners together to develop rigorous evaluation methods and evidence that can guide decisions about AI. Independent research, education, and collaboration would support this work.</p>
+<p class="lead"><strong>In health, predicting what will happen is often not enough. We must also understand why it happens and what would happen if we intervened.</strong></p>
 <div class="actions"><a class="button" href="#institute">Explore our research</a><a class="textlink" href="site/founding-brief.pdf">Founding brief (PDF)</a></div>
 </div></section>
-<section class="shell section split" id="why-haec" aria-labelledby="why-title"><div><p class="kicker">Why HAEC</p><h2 id="why-title">Health demands a different standard of AI evaluation</h2></div><div>
-<p>Artificial intelligence is rapidly transforming nearly every domain, but its application in health presents distinct challenges and responsibilities. AI-generated recommendations, scientific conclusions, and analytical results can directly or indirectly influence human health and well-being.</p>
-<p>General-purpose AI evaluation methods and performance metrics alone are not sufficient to establish the validity, reliability, and trustworthiness of AI in health.</p>
-<p>Healthcare and biomedical research require domain-specific evaluation methodologies, metrics, benchmarks, and frameworks that account for scientific validity, causal reasoning, uncertainty, reproducibility, and the consequences of incorrect conclusions.</p>
-<p>HAEC aims to address this need through independent research, interdisciplinary collaboration, and the development of rigorous evaluation approaches specifically designed for health.</p></div></section>
+<section class="shell section split" id="why-haec" aria-labelledby="why-title"><div><p class="kicker">Why HAEC</p><h2 id="why-title">Why health requires a different standard of AI evaluation</h2></div><div>
+<p>AI-generated recommendations, analyses, and scientific conclusions can influence clinical decisions, public health policies, and human well-being. Evaluating a system in health means asking who will use its output, which decision it will inform, and who could be affected by an error.</p>
+<p>Healthcare and biomedical research need evaluation methods that address scientific validity, reliability, uncertainty, and reproducibility. The choice of benchmark and metric should reflect both the intended task and the consequences of getting it wrong.</p></div></section>
+<section class="band" id="causal-reasoning" aria-labelledby="causal-title"><div class="shell section split"><div><p class="kicker">Distinctive research focus</p><h2 id="causal-title">The central role of causal reasoning</h2></div><div>
+<p>A public health team can evaluate a heat-wave forecast by comparing predicted hospital admissions with observed admissions. Deciding whether to open cooling centers raises a different question. How many admissions would occur in the same population if centers opened, compared with what would happen if they stayed closed?</p>
+<p><strong>Predictive accuracy and causal validity answer different questions.</strong> The forecast can be accurate even when the effect of opening centers is unknown. Evaluating an AI recommendation therefore requires examining the comparison it proposes, the assumptions it makes, and the evidence supporting the expected effect.</p>
+<p>Many health AI tasks can be evaluated directly against observations or expert references. When a system makes a claim about causes or interventions, HAEC aims to carry that question through benchmark design, uncertainty analysis, and independent assessment.</p></div></div></section>
 <div class="pathways"><div class="shell pathways-grid">
 <a href="#institute"><strong>Research agenda</strong><span>Explore six priorities for evaluating AI in healthcare and biomedical research.</span></a>
 <a href="#review"><strong>AI evaluation and assessment</strong><span>See how statistical tests, experiments, and expert judgment can complement one another.</span></a>
@@ -46,7 +49,7 @@ body = """<section class="institute-hero" id="about"><div class="shell">
 </div></div>
 <section class="shell section" id="institute"><p class="kicker">Research agenda</p><h2>Advancing AI evaluation in health</h2><p class="intro">HAEC aims to develop rigorous approaches to evaluating the validity, reliability, reasoning, and performance of AI systems in healthcare and biomedical research.</p><div class="three">
 <article><h3>Health AI Evaluation Methods</h3><p>Develop benchmarks, metrics, and scoring methods that measure how well an AI system performs the health task it was designed for.</p></article>
-<article><h3>Causality and Reasoning</h3><p>Evaluate how AI weighs competing explanations, generalizes from observations, and reasons about interventions. These tasks call for abductive, inductive, and causal reasoning.</p></article>
+<article><h3>Causality and Causal Reasoning</h3><p>Evaluate how AI weighs competing explanations, generalizes from observations, and reasons about interventions. These tasks call for abductive, inductive, and causal reasoning.</p></article>
 <article><h3>Reliability and Uncertainty</h3><p>Test whether findings reproduce across runs and settings, measure variability in outputs, and assess how accurately a system quantifies uncertainty.</p></article>
 <article><h3>Agentic AI Evaluation</h3><p>Assess autonomous decisions within multistep workflows and trace how an error in one step affects later actions and the final result.</p></article>
 <article><h3>Evaluation Standards</h3><p>Develop and test reporting guidelines, evaluation protocols, and best practices so that other teams can interpret and reproduce an assessment.</p></article>
