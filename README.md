@@ -18,3 +18,7 @@ Among the 34 studies charted by December 4, 2026, [15 evaluated the methodologic
 ## Review status
 
 The manuscript and appendix report the December 4, 2026 snapshot. At that cutoff, 62 of 583 eligibility decisions were complete and 521 remained open. One author reviewed all 34 included papers. The 1,292 rule-assisted title exclusions still required independent verification. New records and screening decisions may change the counts above.
+
+## Private website preview
+
+Open `index.html` in a browser from a local copy of this repository. The study index works offline. After updating the Markdown study records, run `python site/build.py` to regenerate the site and review the dated screening totals before sharing a new snapshot.
