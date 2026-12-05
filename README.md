@@ -1,8 +1,17 @@
 # Health AI Evaluation Registry
 
+> [!IMPORTANT]
+> **This is a living registry. I welcome papers and reviews for consideration.**
+>
+> If you have written or come across a study evaluating AI in health research, please send it to me. I also welcome review articles that point to relevant studies and feedback on existing entries. Include the title, DOI or link, and a sentence about what was evaluated. I screen suggested studies against the review criteria and add eligible papers as the evidence grows.
+>
+> **[Email Amir Habibdoust](mailto:ahb3b@missouri.edu?subject=Health%20AI%20Evaluation%20Registry%20submission)** · **[Suggest a paper or correction on GitHub](https://github.com/amirhabibdoust/Health-AI-Evaluation-Registry/issues/new?title=Registry%20suggestion&body=Title%20or%20study%20ID%3A%0A%0ADOI%20or%20link%3A%0A%0AWhat%20was%20evaluated%2C%20or%20what%20should%20be%20updated%3F%0A)**
+>
+> Email is open to everyone. The GitHub link requires access to this private repository.
+
 This living research repository is dedicated to the evaluation of artificial intelligence in health research, with a focus on epidemiology, biostatistics, and causal reasoning. It asks how researchers judge the methodological decisions an AI makes when designing, analyzing, or interpreting an observational study, and what happens when they act on those decisions.
 
-**I will add eligible papers as they are published in this area.** Each addition will have a study record, a completed questionnaire, and links to the evidence supporting its classification. Eligible preprints are included under the review criteria. When a later publication reports the same study, the versions will be linked and the study counted once.
+Each addition will have a study record, a completed questionnaire, and links to the evidence supporting its classification. Eligible preprints are included under the review criteria. When a later publication reports the same study, the versions will be linked and the study counted once.
 
 ## Explore the evidence
 
