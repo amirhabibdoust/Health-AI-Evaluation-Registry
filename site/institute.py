@@ -43,7 +43,7 @@ def grid(title,items):
     return '<section class="shell section"><h2>'+title+'</h2><div class="three">'+''.join(f'<article><h3>{escape(h)}</h3><p>{escape(p)}</p></article>' for h,p in items)+'</div></section>'
 
 def inquiry(topic,body):
-    return 'https://github.com/amirhabibdoust/ai-evaluation-in-epidemiology-and-biostatistics/issues/new?'+urlencode(dict(title=topic,body=body))
+    return 'https://github.com/amirhabibdoust/Health-AI-Evaluation-Registry/issues/new?'+urlencode(dict(title=topic,body=body))
 
 def build_institute(root):
     programs=json.loads((root/'site/research.json').read_text(encoding='utf8'))

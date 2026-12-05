@@ -1,4 +1,4 @@
-# Health AI Evaluation
+# Health AI Evaluation Registry
 
 This living research repository is dedicated to the evaluation of artificial intelligence in health research, with a focus on epidemiology, biostatistics, and causal reasoning. It asks how researchers judge the methodological decisions an AI makes when designing, analyzing, or interpreting an observational study, and what happens when they act on those decisions.
 
@@ -18,11 +18,3 @@ Among the 34 studies charted by December 4, 2026, [15 evaluated the methodologic
 ## Review status
 
 The manuscript and appendix report the December 4, 2026 snapshot. At that cutoff, 62 of 583 eligibility decisions were complete and 521 remained open. One author reviewed all 34 included papers. The 1,292 rule-assisted title exclusions still required independent verification. New records and screening decisions may change the counts above.
-
-## Private website preview
-
-Open `index.html` in a browser from a local copy of this repository. The study index works offline. After updating the Markdown study records, run `python site/build.py` to regenerate the site and review the dated screening totals before sharing a new snapshot.
-
-### AESSI institute preview
-
-The proposed AI Evaluation, Safety and Security Institute has three research programs covering evaluation, safety, and security. Health AI Evaluation is the living review linked under Resources. Open the homepage to explore the eight navigation sections, the three program pages, and the revised founding brief. The site remains a private preview.
