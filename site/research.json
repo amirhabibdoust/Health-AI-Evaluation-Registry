@@ -10,7 +10,7 @@
     "areas": [
       [
         "Evaluation Methodologies and Benchmarks",
-        "Developing evaluation frameworks, performance metrics, scoring rubrics, benchmarks, and validation protocols for AI systems and agents."
+        "Developing evaluation frameworks, performance metrics, scoring rubrics, benchmarks, and validation protocols for AI systems and agents. This work includes technical standards, evaluation guidelines, and reporting frameworks that document how results were obtained."
       ],
       [
         "Reliability, Uncertainty, and Reproducibility",
@@ -100,41 +100,6 @@
       [
         "Healthcare AI Security",
         "Addressing security and privacy challenges associated with AI-enabled healthcare infrastructure, medical data, clinical applications, and biomedical research systems."
-      ]
-    ]
-  },
-  {
-    "name": "AI Governance",
-    "subtitle": "Building foundations for responsible AI development and deployment",
-    "intro": [
-      "The rapid advancement of artificial intelligence creates challenges that cannot be addressed through technical innovation alone.",
-      "Effective governance requires institutional frameworks, standards, policies, accountability mechanisms, and evidence-informed decision-making that evolve alongside AI capabilities.",
-      "Our AI Governance program aims to advance research that supports responsible AI development, deployment, and oversight across sectors."
-    ],
-    "areas": [
-      [
-        "AI Standards and Reporting Guidelines",
-        "Developing transparent standards, reporting frameworks, and best practices for AI research, evaluation, and deployment."
-      ],
-      [
-        "AI Risk Management",
-        "Investigating methodologies and institutional frameworks for identifying, characterizing, communicating, and managing AI-related risks."
-      ],
-      [
-        "Independent Assessment and Accountability",
-        "Exploring mechanisms for independent AI assessment, transparency, auditing, and accountability."
-      ],
-      [
-        "Frontier AI Governance",
-        "Investigating governance challenges associated with increasingly capable and autonomous AI systems, including institutional preparedness and oversight."
-      ],
-      [
-        "Responsible AI Policy",
-        "Contributing evidence-informed research to policy discussions concerning AI development, deployment, regulation, and societal impact."
-      ],
-      [
-        "Healthcare AI Governance",
-        "Investigating governance frameworks for clinical AI, medical foundation models, AI-assisted biomedical research, and automated health-related decision-making."
       ]
     ]
   }

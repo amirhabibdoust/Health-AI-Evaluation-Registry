@@ -25,4 +25,4 @@ Open `index.html` in a browser from a local copy of this repository. The study i
 
 ### AESSI institute preview
 
-The proposed AI Evaluation, Safety and Security Institute has four research programs covering evaluation, safety, security, and governance. Health AI Evaluation is the living review linked under Resources. Open the homepage to explore the eight navigation sections, the four program pages, and the revised founding brief. The site remains a private preview.
+The proposed AI Evaluation, Safety and Security Institute has three research programs covering evaluation, safety, and security. Health AI Evaluation is the living review linked under Resources. Open the homepage to explore the eight navigation sections, the three program pages, and the revised founding brief. The site remains a private preview.
