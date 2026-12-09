@@ -7,35 +7,35 @@
 >
 > **[Email Amir Habibdoust](mailto:ahb3b@missouri.edu?subject=Health%20AI%20Evaluation%20Registry%20submission)** · **[Suggest a paper or correction on GitHub](https://github.com/amirhabibdoust/Health-AI-Evaluation-Registry/issues/new?title=Registry%20suggestion&body=Title%20or%20study%20ID%3A%0A%0ADOI%20or%20link%3A%0A%0AWhat%20was%20evaluated%2C%20or%20what%20should%20be%20updated%3F%0A)**
 >
-> Email is open to everyone. The GitHub link requires access to this private repository.
 
-This living research repository is dedicated to the evaluation of artificial intelligence in health research, with a focus on epidemiology, biostatistics, and causal reasoning. It asks how researchers judge the methodological decisions an AI makes when designing, analyzing, or interpreting an observational study, and what happens when they act on those decisions.
+## Evaluating agentic AI in epidemiology and biostatistics
 
-Each addition will have a study record, a completed questionnaire, and links to the evidence supporting its classification. Eligible preprints are included under the review criteria. When a later publication reports the same study, the versions will be linked and the study counted once.
+This scoping review examines methodological decisions that AI agents made within observational health analyses or simulations of those analyses. Eligible studies implemented an agent-directed action and evaluated the decision, its consequences, or both. Eligible preprints are included. Linked versions count once.
 
-## Explore the evidence
+## Manuscript and evidence
 
-- [Read the interim review with Appendices A–E](Interim%20scoping%20review%20with%20appendices%20A-E.pdf).
-- [Browse the 34 included studies by evaluation stage](STUDIES.md). Each study record links to its source paper and shows the evidence behind the questionnaire answers.
-- [Download all completed questionnaires in Excel](Observational%20health%20AI%20-%20completed%20questionnaires.xlsx).
-- [Read the search strategies, eligibility criteria, and study-level coding](Supplement%20-%20AI%20evaluation%20in%20observational%20health%20research.pdf).
+- **Manuscript** · [PDF](Agentic%20AI%20in%20epidemiology%20and%20biostatistics.pdf) · [Word](Agentic%20AI%20in%20epidemiology%20and%20biostatistics.docx)
+- **Supplementary appendix A–F** · [PDF](Agentic%20AI%20in%20epidemiology%20and%20biostatistics%20-%20supplement.pdf) · [Word](Agentic%20AI%20in%20epidemiology%20and%20biostatistics%20-%20supplement.docx)
+- [Study index and source papers](STUDIES.md) · [Completed questionnaires (Excel)](Observational%20health%20AI%20-%20completed%20questionnaires.xlsx) · [Record-level reasons for exclusion](PRISMA-exclusion-reasons.csv)
 
-## What the interim review found
+## Study selection and findings
 
-Among the 34 studies charted by December 4, 2026, [15 evaluated the methodological choice alone](STUDIES.md#choice-alone), [7 evaluated a downstream outcome alone](STUDIES.md#downstream-outcome-alone), and [12 evaluated both](STUDIES.md#choice-and-downstream-outcome). For example, researchers might ask experts to judge an AI-selected adjustment set, then estimate how much the treatment effect changes when that set is used. Some studies evaluated a recommendation and reported an outcome for the entire workflow. The count of 12 therefore gives an upper bound on the number that traced a specific decision to its consequence.
+Searches of PubMed, Europe PMC, OpenAlex and arXiv identified 4,534 records. After removal of 1,050 duplicates and 13 linked versions, 3,471 records were screened. Title and abstract screening excluded 3,269 records and linked 18 further versions. Of 184 records advanced, two reports were not retrieved and 157 records were excluded at eligibility assessment. Of the 25 remaining studies, 12 did not meet the agentic criterion. The review includes **13 studies**.
 
-![Counts of studies by methodological decision and whether they assessed the choice, its consequences, or both.](figures/figure-2-decision-and-evaluation-stage.png)
+Seven studies evaluated both the decision and its consequences, four evaluated consequences alone, and two evaluated the decision alone. The review used a single reviewer and adopted the agentic criterion after examining candidate studies. The appendix documents these decisions.
 
-*Figure 2. Primary methodological decision and stage of evaluation for each of the 34 studies. Consequences include changes in cohorts, statistical outputs and treatment estimates.*
+![Selection of the 13 included studies.](figures/figure-1-study-selection.png)
 
-![Reference standards and checks on variation reported across the 34 studies.](figures/figure-3-references-and-variation.png)
+*Figure 1. Selection of the 13 included studies.*
 
-*Figure 3. Evaluation references and checks on variation. Each row has a denominator of 34 studies. Categories overlap within and across panels.*
+![Primary application of each included study.](figures/figure-2-applications.png)
 
-![TrialCalibre1 reviewer ratings, EmulatRx effect recovery, and EMULATE detection of seeded flaws.](figures/figure-4-trial-emulation-evaluations.png)
+*Figure 2. Primary application of each included study.*
 
-*Figure 4. Three ways to evaluate trial emulation. TrialCalibre1 reports reviewer-specific counts, EmulatRx compares estimates with known simulation parameters, and EMULATE counts seeded flaws detected. Vertical bars in panel B show reported 95% confidence intervals.*
+![Evaluation references and variation checks. Categories overlap.](figures/figure-3-references-and-variation.png)
 
-## Review status
+*Figure 3. Evaluation references and variation checks. Categories overlap.*
 
-The manuscript and appendix report the December 4, 2026 snapshot. At that cutoff, 62 of 583 eligibility decisions were complete and 521 remained open. One author reviewed all 34 included papers. The 1,292 rule-assisted title exclusions still required independent verification. New records and screening decisions may change the counts above.
+![TrialCalibre1 reviewer ratings and human and agent hazard ratios, EmulatRx simulated effects, and AERO mortality estimates.](figures/figure-4-trial-emulation-evaluations.png)
+
+*Figure 4. TrialCalibre1 reviewer ratings and human and agent hazard ratios, EmulatRx simulated effects, and AERO mortality estimates.*
