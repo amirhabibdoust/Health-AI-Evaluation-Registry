@@ -1,5 +1,13 @@
 # Health AI Evaluation Registry
 
+## About the Health AI Evaluation Registry
+
+The Health AI Evaluation Registry brings together research on how AI systems are evaluated in **epidemiology, biostatistics, and causal inference**. Its purpose is to help researchers understand what an AI system was asked to do, how its work was checked, and what the evidence tells us about when its outputs can be trusted.
+
+Evaluation matters in these fields because analytical choices shape the evidence used to make health decisions. When researchers compare two treatments, for example, an AI system might help decide who enters the study, when follow-up begins, or which differences between patients require adjustment. A small change in any of those decisions can alter the estimated benefits or harms of treatment. A result can look plausible even when the analysis answers a different question from the one researchers intended to ask.
+
+The registry begins with a scoping review of **AI agents making methodological decisions in observational health research**. For each study, it documents the decision the agent made, how researchers evaluated it, and whether they examined its effect on the resulting analysis. The registry will grow as new studies are published.
+
 > [!IMPORTANT]
 > **This is a living registry. I welcome papers and reviews for consideration.**
 >
